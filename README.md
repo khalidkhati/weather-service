@@ -20,6 +20,5 @@ It provides current weather information for a user-provided city using the Open-
 ## Build and Run with Docker
 
 ### 1) Build the image
-`ash
+```bash
 docker build -t weather-service .
-
