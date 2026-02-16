@@ -22,3 +22,18 @@ It provides current weather information for a user-provided city using the Open-
 ### 1) Build the image
 ```bash
 docker build -t weather-service .
+```
+
+### 2) Run the container (port 8080)
+```bash
+docker run --name weather-service -p 8080:8080 -d weather-service
+```
+### 3) Test the service
+```bash
+curl.exe http://localhost:8080/health
+curl.exe "http://localhost:8080/weather?city=Gaza"
+```
+
+
+
+
